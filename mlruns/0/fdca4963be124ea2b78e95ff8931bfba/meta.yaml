@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/krish%20naik%20aiml%20ds/MLflow/mlruns/0/fdca4963be124ea2b78e95ff8931bfba/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fdca4963be124ea2b78e95ff8931bfba
+run_name: resilient-snail-834
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762024327369
+status: 1
+tags: []
+user_id: mkshc
